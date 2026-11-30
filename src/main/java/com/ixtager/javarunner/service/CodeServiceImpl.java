@@ -14,8 +14,6 @@ public class CodeServiceImpl implements CodeService {
     @Override
     public String saveAndRun(String code) {
         try {
-            codeUtil.compileAndRun(code);
-
             return codeUtil.compileAndRun(code);
         }
         catch (IOException | InterruptedException e) {

@@ -42,7 +42,8 @@ public class CodeUtil {
             }
 
             return output.isEmpty() ? "Successfully" : output;
-        } finally {
+        }
+        finally {
             deleteRecursively(runDir);
         }
     }
